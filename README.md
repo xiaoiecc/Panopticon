@@ -1,6 +1,6 @@
 # 圆形监狱　/　パノプティコン
 
-[**下载可编辑工程 · Panopticon.7z**](https://github.com/xiaoiecc/Panopticon/releases/latest/download/Panopticon.7z)　·　[校验值与版本说明](https://github.com/xiaoiecc/Panopticon/releases/latest)　·　[原作 MV](https://www.bilibili.com/video/BV1W8cwzeEr1/)
+[**下载可编辑工程 · Panopticon.7z**](https://github.com/xiaoiecc/Panopticon/releases/latest/download/Panopticon.7z)　·　[哔哩哔哩全曲展示](https://www.bilibili.com/video/BV1kzUWzCE5c/)　·　[原作 MV](https://www.bilibili.com/video/BV1W8cwzeEr1/)
 
 r-906 feat. 初音ミク《パノプティコン》的非官方扒带与足立零翻调。GPT-6.3 Astra 在 3 小时内完成了伴奏扒带、制谱和足立零调音。工程按 174 BPM、4/4 拍编排，开头预留两拍。
 
@@ -28,4 +28,3 @@ r-906 feat. 初音ミク《パノプティコン》的非官方扒带与足立�
 原曲与原 MV 素材出自 [r-906 feat. 初音ミク《パノプティコン》](https://www.bilibili.com/video/BV1W8cwzeEr1/)。本次翻调使用足立レイ（足立零）声库。
 
 本仓库公开的是这次复刻的可编辑工程，与原作者的工程和制作参数可能有差异。原曲、歌词、角色及第三方素材的权利归相应权利人。本次公开未另附开源许可证。
-
